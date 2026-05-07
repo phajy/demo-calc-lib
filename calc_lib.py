@@ -23,6 +23,6 @@ def divide(a, b):
     return a / b
 
 def power(a,b):
-    """Power a^b"""
+    """This is a new function... Power a^b"""
     return a**b
 
